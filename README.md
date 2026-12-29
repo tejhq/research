@@ -12,6 +12,14 @@ Open, reproducible studies of popular beliefs about Indian markets. Each episode
 
 ![Episode 1](ep01-survivorship/charts/hero_1600x900.png)
 
+## Other studies
+
+| Study | Finding | Notebook |
+|---|---|---|
+| [BANKNIFTY weekly straddles](banknifty-weekly-straddles/) | Four trading days before expiry, the at-the-money straddle cost 2.04% of strike on average and the index moved 1.96% (440 weekly expiries, Jun 2016 to Nov 2024, before costs). That gap is too small to tell apart from zero. Runs without a key. [Write-up with charts](https://tejhq.dev/blog/banknifty-weekly-straddle-backtest?utm_source=github&utm_campaign=research). | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tejhq/research/blob/main/banknifty-weekly-straddles/banknifty_weekly_straddles.ipynb) |
+
+![BANKNIFTY weekly straddles](banknifty-weekly-straddles/charts/hero_1600x900.png)
+
 ## How to run
 
 1. Click the **Open in Colab** badge for an episode (or download the `.ipynb` and open it in Jupyter, Python 3.10+).
@@ -20,7 +28,7 @@ Open, reproducible studies of popular beliefs about Indian markets. Each episode
    - Free key: https://tejhq.dev/keys?utm_source=github&utm_campaign=research
    - Retail: https://tejhq.dev/upgrade?tier=retail&utm_source=github&utm_campaign=research
 
-Every number is cut at a fixed date printed in the notebook, and each notebook pins the Hugging Face dataset to one commit, so results do not drift as the dataset updates. Found a flaw in a method? Open an issue; we will rerun and post the result either way.
+Every number is cut at a fixed date printed in the notebook, and each notebook that uses the Hugging Face dataset pins it to one commit, so results do not drift as the dataset updates. Found a flaw in a method? Open an issue; we will rerun and post the result either way.
 
 ## Important information
 
