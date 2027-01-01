@@ -17,8 +17,11 @@ Open, reproducible studies of popular beliefs about Indian markets. Each episode
 | Study | Finding | Notebook |
 |---|---|---|
 | [BANKNIFTY weekly straddles](banknifty-weekly-straddles/) | Four trading days before expiry, the at-the-money straddle cost 2.04% of strike on average and the index moved 1.96% (440 weekly expiries, Jun 2016 to Nov 2024, before costs). That gap is too small to tell apart from zero. Runs without a key. [Write-up with charts](https://tejhq.dev/blog/banknifty-weekly-straddle-backtest?utm_source=github&utm_campaign=research). | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tejhq/research/blob/main/banknifty-weekly-straddles/banknifty_weekly_straddles.ipynb) |
+| [NIFTY 100 dividend matching](dividend-matching/) | 602 of 2,134 NIFTY 100 dividends (28%) fail a join to daily prices on symbol and ISIN, because NSE's record carries an old ISIN or a later symbol (Jan 2012 to Nov 2026). Includes a fix. Runs without a key. [Write-up with charts](https://tejhq.dev/blog/nse-dividends-wrong-isin?utm_source=github&utm_campaign=research). | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tejhq/research/blob/main/dividend-matching/dividend_matching.ipynb) |
 
 ![BANKNIFTY weekly straddles](banknifty-weekly-straddles/charts/hero_1600x900.png)
+
+![NIFTY 100 dividend matching](dividend-matching/charts/hero_1600x900.png)
 
 ## How to run
 
@@ -42,4 +45,4 @@ Trading and investing in securities, and especially in futures and options, invo
 
 ## Licence
 
-Code: MIT, see [LICENSE](LICENSE). Data is not included in this repository and is not covered by the MIT licence: it is downloaded at run time from TejHQ (the Hugging Face dataset under the terms on its dataset card, and the TejHQ API under the TejHQ terms). Charts and text: (c) TejHQ, shareable with attribution.
+Code: MIT, see [LICENSE](LICENSE). Data is not covered by the MIT licence. Apart from small result tables kept beside some notebooks, it is not included here: it is downloaded at run time from TejHQ (the Hugging Face dataset under the terms on its dataset card, and the TejHQ API under the TejHQ terms). Charts and text: (c) TejHQ, shareable with attribution.
